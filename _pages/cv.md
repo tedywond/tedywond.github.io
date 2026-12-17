@@ -10,7 +10,7 @@ toc:
 ---
 
 # Tewodros Wondifraw Ayalew  
-**Updated:** November 3, 2026  
+**Updated:** December 17, 2026  
 **Email:** tewodrosayalew@uchicago.edu  
 **Website:** [tedywond.github.io](https://tedywond.github.io/)  
 **GitHub:** [tedywond](https://github.com/tedywond) · **Scholar:** [profile](https://scholar.google.com/citations?user=bWWi098AAAAJ)  
@@ -30,7 +30,7 @@ Before my PhD, I received an M.Sc. in Computer Science from the University of Sa
 ## Education
 
 **The University of Chicago**, Chicago, Illinois  
-_PhD in Computer Science_ (Sept 2022 – Present)  
+_PhD in Computer Science_ (Sept 2022 – Expected June 2028)  
 Advisor: Dr. Matthew Walter (RIPL / TTIC)  
 Focus: world models, latent actions, robot learning
 
@@ -48,7 +48,8 @@ _BSc in Software Engineering_ (Sept 2011 – July 2016)
 
 **Graduate Research Assistant, RIPL, TTIC / UChicago** (Sept 2022 – Present)  
 Advisor: Dr. Matthew Walter  
-- **CLAW:** End-to-end latent action world model from action-free video (incl. Something-Something V2, 220,847 videos). Planning/imitation on sim and real UR5; e.g. 43% RoboDesk upright-block vs. 5% AdaWorld; 1.7/3.0 long-horizon UR5 vs. 1.5 AdaWorld.  
+- **AVA (under review, ICRA 2027):** Co-developed a camera-invariant imitation learning method using adversarial view alignment, validated with 800 real-robot rollouts under unseen camera viewpoints.  
+- **CLAW (ICLR 2027):** End-to-end latent action world model from action-free video (incl. Something-Something V2, 220,847 videos). Planning/imitation on sim and real UR5; e.g. 43% RoboDesk upright-block vs. 5% AdaWorld; 1.7/3.0 long-horizon UR5 vs. 1.5 AdaWorld.  
 - **PROGRESSOR (ICCV 2025):** Self-supervised visual progress reward with online push-back; Meta-World RL and real-UR5 few-shot offline RL under noisy demos. [Code](https://github.com/ripl/progressor)  
 - **Benchmark audit (CoRL 2026 Oral):** Co-authored diagnostics for shortcut solvability, significance, overfitting, and data-source dependence. [Code](https://github.com/ripl/ManipulationBenchmarkAudit)
 
@@ -64,9 +65,13 @@ Unsupervised domain adaptation for semantic segmentation under adverse weather.
 
 - **CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization**  
   *Tewodros W. Ayalew*, Matthew Jeung, Samuel Wheeler, Xiao Zhang, Andre de la Cruz Arce, Kaylene Stocking, Michael Maire, Matthew R. Walter  
-  _CoRL 2026 Workshop PhysWM_ **[Accepted]**; also WM@Booth 2026 **[Lightning Talk]** and MWRW 2026  
+  _ICLR 2027_ **[Accepted]**; also CoRL 2026 Workshop PhysWM, WM@Booth 2026 **[Lightning Talk]**, and MWRW 2026 **[Contributed Talk]**
   Takeaway: continuous latent actions + diffusion world model from action-free video; planning/imitation on real UR5.  
   [Project](https://ripl.github.io/claw/) · [arXiv](https://arxiv.org/abs/2606.04130) · [Video](https://tedywond.github.io/assets/video/claw_action_transfer.mp4)
+
+- **AVA: Camera-Invariant Imitation Learning via Adversarial View Alignment**  
+  *Tewodros W. Ayalew*, Xiangshan Tan, Tomás Quinteros, Matthew Walter  
+  _Under review at ICRA 2027_
 
 - **PROGRESSOR: A Perceptually Guided Reward Estimator with Self-Supervised Online Refinement**  
   *Tewodros W. Ayalew*, Xiao Zhang, Kevin Yuanbo Wu, Tianchong Jiang, Michael Maire, Matthew Walter  

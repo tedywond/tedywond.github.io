@@ -18,6 +18,7 @@ announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 10 # leave blank to include all the news in the `_news` folder
+  visible: 3 # newest items shown by default, the rest are collapsed under "Show older news"
 
 latest_posts:
   enabled: false
