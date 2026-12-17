@@ -16,9 +16,9 @@ social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 10 # leave blank to include all the news in the `_news` folder
-  visible: 3 # newest items shown by default, the rest are collapsed under "Show older news"
+  scrollable: false # collapsing older items replaces the scroll box
+  limit: # blank includes every item in the `_news` folder
+  visible_since: 2026-01-01 # items on or after this date are shown, older ones are collapsed under "Show older news"
 
 latest_posts:
   enabled: false
